@@ -1,25 +1,13 @@
-import logo from './logo.svg';
-import './App.css';
+import StudyPredictor from './services/StudyPredictor';
+import StudyForm from './components/StudyForm';
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+  const predictor = new StudyPredictor();
+  return(
+    <div>
+      <h1>AI Study Predictor</h1>
+      <StudyForm predictor={predictor} />
     </div>
   );
 }
-
 export default App;
